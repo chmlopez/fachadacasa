@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Fachada Residencial",
+  "description": "Simulador interactivo en tiempo real para personalizar colores y texturas de una fachada moderna basada en planos de arquitectura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
